@@ -227,3 +227,7 @@ A resposta `200 OK` confirma que o tráfego HTTP está passando pelo peering de 
 Atividade prática de treinamento em AWS realizada como parte do meu aprendizado. Este repositório é um registro pessoal de estudo, escrito com minhas próprias palavras, sem reproduzir conteúdo protegido do material original.
 
 Referência conceitual consultada: documentação oficial do Amazon VPC e do Reachability Analyzer (AWS), disponível em https://docs.aws.amazon.com/vpc/.
+
+---
+
+**Data da atividade:** 15 de outubro de 2026.
